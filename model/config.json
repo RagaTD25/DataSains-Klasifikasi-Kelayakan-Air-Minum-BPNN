@@ -1,0 +1,17 @@
+{
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "threshold": 0.5,
+  "model": "Model 2",
+  "arsitektur": "16-8",
+  "seed": 42
+}
